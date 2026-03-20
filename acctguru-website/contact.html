@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — AcctGuru</title>
+  <meta name="description" content="Ready to take control of your business finances? Connect with AcctGuru today and schedule your consultation." />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Contact-page specific styles */
+    .contact-layout {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .ghl-section {
+      padding: 80px 52px 60px;
+      background: var(--off-white);
+    }
+    .ghl-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .ghl-header { margin-bottom: 48px; }
+
+    #ghl-form-placeholder {
+      min-height: 520px;
+      background: var(--white);
+      border: 2px dashed var(--border-dark);
+      border-radius: var(--r-xl);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      text-align: center;
+      padding: 60px 40px;
+    }
+    .placeholder-ico {
+      width: 70px; height: 70px;
+      border-radius: 50%;
+      background: var(--border);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gray);
+      margin-bottom: 4px;
+    }
+    .placeholder-ico svg { width: 32px; height: 32px; }
+    #ghl-form-placeholder h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem; font-weight: 700;
+      color: var(--text-mid);
+    }
+    #ghl-form-placeholder p {
+      font-size: 0.9rem; color: var(--gray);
+      max-width: 380px; line-height: 1.6;
+    }
+    .placeholder-tag {
+      display: inline-block;
+      padding: 4px 14px;
+      background: rgba(26,82,200,0.08);
+      border: 1px solid rgba(26,82,200,0.15);
+      border-radius: 100px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-top: 4px;
+    }
+
+    /* Contact info */
+    .ci-section {
+      padding: 80px 52px;
+      background: var(--white);
+    }
+    .ci-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .ci-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 48px;
+    }
+    .ci-card {
+      text-align: center;
+      padding: 38px 24px;
+      border: 1px solid var(--border);
+      border-radius: var(--r-lg);
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+    .ci-card:hover {
+      border-color: var(--blue);
+      box-shadow: var(--shadow);
+    }
+    .ci-ico {
+      width: 54px; height: 54px;
+      border-radius: 50%;
+      background: rgba(26,82,200,0.07);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--blue);
+      margin: 0 auto 16px;
+    }
+    .ci-ico svg { width: 24px; height: 24px; }
+    .ci-lbl {
+      font-size: 0.7rem; font-weight: 700;
+      letter-spacing: 0.13em; text-transform: uppercase;
+      color: var(--gray); margin-bottom: 8px;
+    }
+    .ci-val {
+      font-size: 0.9375rem; font-weight: 600;
+      color: var(--text); line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .ghl-section, .ci-section { padding-left: 24px; padding-right: 24px; }
+      .ci-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ─── Navigation ──────────────────────────────────── -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo">Acct<em>Guru</em></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="business-formation.html">Business Formation</a></li>
+      <li><a href="accounting-services.html">Accounting Services</a></li>
+      <li><a href="cost-reports.html">Cost Reports</a></li>
+      <li><a href="payroll-accounting.html">Payroll Accounting</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Get Started</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ─── Page Hero ────────────────────────────────────── -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-dots"></div>
+    <div class="page-hero-inner">
+      <div class="page-hero-label">Contact &amp; Inquiry</div>
+      <h1 class="page-hero-title">Let's Start a<br><em>Conversation</em></h1>
+      <p class="page-hero-sub">Whether you're launching a new business, looking for better accounting, or ready to hand off your payroll — we're here. Fill out the form below and an AcctGuru specialist will reach out within one business day.</p>
+    </div>
+  </section>
+
+  <!-- ─── GHL Form Section ─────────────────────────────── -->
+  <section class="ghl-section">
+    <div class="ghl-inner">
+      <div class="ghl-header reveal">
+        <div class="section-label">Send an Inquiry</div>
+        <h2 class="section-title">Tell Us About Your <span class="accent">Business</span></h2>
+        <p class="section-sub">Complete the form below and we'll get back to you within one business day to schedule your complimentary consultation.</p>
+      </div>
+
+      <!--
+        ============================================================
+        GHL FORM EMBED — PLACE YOUR GOHIGHLEVEL FORM EMBED CODE HERE
+        ============================================================
+      -->
+      <div id="ghl-form-placeholder">
+        <div class="placeholder-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+          </svg>
+        </div>
+        <h3>Inquiry Form</h3>
+        <p>Your GoHighLevel (GHL) contact form will be embedded here. Replace this placeholder with your GHL embed code snippet.</p>
+        <span class="placeholder-tag">GHL Form Embed</span>
+      </div>
+      <!-- ============================================================ -->
+
+    </div>
+  </section>
+
+  <!-- ─── Contact Info ─────────────────────────────────── -->
+  <section class="ci-section">
+    <div class="ci-inner">
+      <div class="reveal">
+        <div class="section-label">Contact Information</div>
+        <h2 class="section-title">Other Ways to <span class="accent">Reach Us</span></h2>
+      </div>
+      <div class="ci-grid">
+
+        <div class="ci-card reveal">
+          <div class="ci-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div class="ci-lbl">Office Address</div>
+          <div class="ci-val">123 Financial Plaza, Suite 400<br>New York, NY 10001</div>
+        </div>
+
+        <div class="ci-card reveal reveal-delay-1">
+          <div class="ci-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 1h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+          </div>
+          <div class="ci-lbl">Phone</div>
+          <div class="ci-val">+1 (555) 000-0000</div>
+        </div>
+
+        <div class="ci-card reveal reveal-delay-2">
+          <div class="ci-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <div class="ci-lbl">Email</div>
+          <div class="ci-val">info@acctguru.com</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CTA Banner ───────────────────────────────────── -->
+  <section class="cta-banner">
+    <div class="cta-inner">
+      <h2 class="cta-title">Your Financial Partner Is Ready When You Are</h2>
+      <p class="cta-sub">From your first inquiry to long-term partnership, AcctGuru is committed to your business's financial success at every stage.</p>
+      <a href="#ghl-form-placeholder" class="btn btn-white">Send an Inquiry</a>
+    </div>
+  </section>
+
+  <!-- ─── Footer ───────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">Acct<em>Guru</em></div>
+          <p>Professional accounting and financial services for businesses at every stage of growth. Building financial clarity, one business at a time.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="business-formation.html">Business Formation</a></li>
+            <li><a href="accounting-services.html">Accounting Services</a></li>
+            <li><a href="cost-reports.html">Cost Reports</a></li>
+            <li><a href="payroll-accounting.html">Payroll Accounting</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get In Touch</h4>
+          <ul>
+            <li><a href="contact.html">Schedule a Consultation</a></li>
+            <li><a href="contact.html">Send an Inquiry</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 AcctGuru. All rights reserved.</p>
+        <p>Expert Financial Services, Delivered Globally.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('navToggle');
+    const links  = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
